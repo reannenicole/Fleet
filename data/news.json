@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:37+00:00",
+ "updated": "2026-11-30T19:20+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -31,7 +31,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 8
+   "count": 9
   },
   {
    "source": "Traffic Commissioners guidance",
@@ -108,6 +108,60 @@
  ],
  "items": [
   {
+   "title": "Apply for Individual Vehicle Approval (IVA): buses and coaches",
+   "link": "https://www.gov.uk/guidance/apply-for-individual-vehicle-approval-iva-buses-and-coaches",
+   "summary": "Apply for Individual Vehicle Approval (IVA) if you’re making or importing a single bus or coach, or a very small number of buses or coaches.",
+   "date": "2026-11-30T14:40:24+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Apply for Individual Vehicle Approval (IVA): trailers",
+   "link": "https://www.gov.uk/guidance/apply-for-individual-vehicle-approval-iva-trailers",
+   "summary": "Apply for Individual Vehicle Approval (IVA) if you’re making or importing a single trailer, or a very small number of trailers.",
+   "date": "2026-11-30T14:38:05+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Apply for Individual Vehicle Approval (IVA): vans and light goods vehicles",
+   "link": "https://www.gov.uk/guidance/apply-for-individual-vehicle-approval-iva-vans-and-light-goods-vehicles",
+   "summary": "Apply for Individual Vehicle Approval (IVA) if you're making or importing a very small number of vans or light goods vehicles (also known as IVA 1LG).",
+   "date": "2026-11-30T14:35:44+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Apply for Individual Vehicle Approval (IVA): cars",
+   "link": "https://www.gov.uk/guidance/apply-for-individual-vehicle-approval-iva-cars",
+   "summary": "Apply for Individual Vehicle Approval (IVA) if you’re making or importing a single car or a very small number of cars (also known as IVA 1C).",
+   "date": "2026-11-30T14:32:52+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Apply for Individual Vehicle Approval (IVA): lorries and goods vehicles",
+   "link": "https://www.gov.uk/guidance/apply-for-individual-vehicle-approval-iva-lorries-and-goods-vehicles",
+   "summary": "Apply for Individual Vehicle Approval (IVA) if you’re making or importing a single lorry or a very small number of lorries or goods vehicles.",
+   "date": "2026-11-30T14:32:28+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "MOT testing guide for test stations",
+   "link": "https://www.gov.uk/guidance/mot-testing-guide",
+   "summary": "How the MOT scheme is administered and the rules for authorised examiners, testers and testing different types of vehicles.",
+   "date": "2026-11-30T08:49:02+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
    "title": "MOT inspection manual: cars and passenger vehicles",
    "link": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles",
    "summary": "Inspection processes and rules for car, private bus and light commercial vehicle (class 3, 4, 5 and 7 vehicle) MOT tests.",
@@ -158,15 +212,6 @@
    "summary": "How local authorities can calculate reimbursement to bus operators that carry concessionary passholders.",
    "date": "2026-11-24T09:30:08+00:00",
    "source": "DfT guidance",
-   "type": "Guidance update",
-   "section": "updates"
-  },
-  {
-   "title": "MOT testing guide for test stations",
-   "link": "https://www.gov.uk/guidance/mot-testing-guide",
-   "summary": "How the MOT scheme is administered and the rules for authorised examiners, testers and testing different types of vehicles.",
-   "date": "2026-11-16T12:29:29+00:00",
-   "source": "DVSA guidance",
    "type": "Guidance update",
    "section": "updates"
   },
