@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:20+00:00",
+ "updated": "2026-12-02T02:43+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -31,7 +31,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 9
+   "count": 11
   },
   {
    "source": "Traffic Commissioners guidance",
@@ -103,10 +103,37 @@
    "section": "news",
    "ok": true,
    "checked": 20,
-   "count": 0
+   "count": 1
   }
  ],
  "items": [
+  {
+   "title": "7. Particular types of vehicle and adaptations",
+   "link": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/7-particular-types-of-vehicle-and-adaptations",
+   "summary": "Guidance for driving examiners on particular types of vehicle and adaptations.",
+   "date": "2026-12-01T13:12:26+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Vehicle Certification Agency business plan for 2026 to 2027",
+   "link": "https://www.gov.uk/government/speeches/vehicle-certification-agency-business-plan-for-2026-to-2027",
+   "summary": "Announcing the publication of the Vehicle Certification Agency (VCA) 2026 to 2027 business plan.",
+   "date": "2026-12-01T11:58:55+00:00",
+   "source": "DfT news",
+   "type": "News",
+   "section": "news"
+  },
+  {
+   "title": "Get ECMT permits to transport goods internationally",
+   "link": "https://www.gov.uk/guidance/ecmt-international-road-haulage-permits",
+   "summary": "Apply for permits to transport goods to, through or from European Conference of Ministers of Transport (ECMT) countries, and the rules you must follow.",
+   "date": "2026-12-01T10:00:03+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
   {
    "title": "Apply for Individual Vehicle Approval (IVA): buses and coaches",
    "link": "https://www.gov.uk/guidance/apply-for-individual-vehicle-approval-iva-buses-and-coaches",
