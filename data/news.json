@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-03T07:31+00:00",
+ "updated": "2026-12-04T14:56+00:00",
  "feeds": [
   {
    "source": "New UK laws",
    "type": "New law",
    "section": "updates",
-   "ok": true,
-   "checked": 40,
-   "count": 0
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "New Acts of Parliament",
@@ -31,7 +30,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 12
+   "count": 11
   },
   {
    "source": "Traffic Commissioners guidance",
@@ -39,7 +38,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 2
+   "count": 3
   },
   {
    "source": "DfT guidance",
@@ -47,7 +46,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 4
+   "count": 3
   },
   {
    "source": "DVLA guidance",
@@ -107,6 +106,24 @@
   }
  ],
  "items": [
+  {
+   "title": "A guide to instructing transport consultants",
+   "link": "https://www.gov.uk/guidance/a-guide-to-instructing-transport-consultants",
+   "summary": "Guidance for operators on selecting an effective transport consultant to provide services for operator's licences.",
+   "date": "2026-12-03T16:26:32+00:00",
+   "source": "Traffic Commissioners guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "MOT testing guide for test stations",
+   "link": "https://www.gov.uk/guidance/mot-testing-guide",
+   "summary": "How the MOT scheme is administered and the rules for authorised examiners, testers and testing different types of vehicles.",
+   "date": "2026-12-03T10:46:07+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
   {
    "title": "Find software and IT that works with DVSA earned recognition",
    "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-it-or-software-you-need",
@@ -189,15 +206,6 @@
    "section": "updates"
   },
   {
-   "title": "MOT testing guide for test stations",
-   "link": "https://www.gov.uk/guidance/mot-testing-guide",
-   "summary": "How the MOT scheme is administered and the rules for authorised examiners, testers and testing different types of vehicles.",
-   "date": "2026-11-30T08:49:02+00:00",
-   "source": "DVSA guidance",
-   "type": "Guidance update",
-   "section": "updates"
-  },
-  {
    "title": "MOT inspection manual: cars and passenger vehicles",
    "link": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles",
    "summary": "Inspection processes and rules for car, private bus and light commercial vehicle (class 3, 4, 5 and 7 vehicle) MOT tests.",
@@ -238,7 +246,7 @@
    "link": "https://www.gov.uk/government/publications/stickers-or-other-items-in-front-and-rear-windscreens",
    "summary": "Guidance on the law on sticking items on vehicle windows which could obscure the view.",
    "date": "2026-11-24T10:16:38+00:00",
-   "source": "DVSA guidance",
+   "source": "DfT guidance",
    "type": "Guidance update",
    "section": "updates"
   },
