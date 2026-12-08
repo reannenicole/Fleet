@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:42+00:00",
+ "updated": "2026-12-08T18:35+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -207,6 +207,15 @@
    "section": "updates"
   },
   {
+   "title": "EM on End of Life Vehicle Regulation (Regulation (EU) 2026/1738)",
+   "link": "https://www.gov.uk/government/publications/em-on-end-of-life-vehicle-regulation-regulation-eu-20261738",
+   "summary": "The government's summary of a Regulation on circularity requirements for vehicle design and on management of end-of-life vehicles.",
+   "date": "2026-11-30T00:00:00+00:00",
+   "source": "DfT consultations",
+   "type": "Consultation",
+   "section": "updates"
+  },
+  {
    "title": "MOT inspection manual: cars and passenger vehicles",
    "link": "https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles",
    "summary": "Inspection processes and rules for car, private bus and light commercial vehicle (class 3, 4, 5 and 7 vehicle) MOT tests.",
@@ -258,6 +267,15 @@
    "date": "2026-11-24T09:30:08+00:00",
    "source": "DfT guidance",
    "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "DVSA counter fraud strategy and response plan, 2026 to 2029",
+   "link": "https://www.gov.uk/government/publications/dvsa-counter-fraud-strategy-and-response-plan-2026-to-2029",
+   "summary": "This strategy and response plan set out how the Driver and Vehicle Standards Agency (DVSA) will prevent, detect and respond to fraud, bribery, and corruption.",
+   "date": "2026-11-16T09:30:00+00:00",
+   "source": "DVSA consultations",
+   "type": "Consultation",
    "section": "updates"
   },
   {
