@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:35+00:00",
+ "updated": "2026-12-09T21:09+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -31,7 +31,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 11
+   "count": 10
   },
   {
    "source": "Traffic Commissioners guidance",
@@ -47,7 +47,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 3
+   "count": 4
   },
   {
    "source": "DVLA guidance",
@@ -107,6 +107,24 @@
   }
  ],
  "items": [
+  {
+   "title": "Find a dangerous goods safety adviser",
+   "link": "https://www.gov.uk/government/publications/find-a-dangerous-goods-safety-adviser",
+   "summary": "Find contact details for dangerous goods safety advisers (DGSA) that can help you transport dangerous goods safely.",
+   "date": "2026-12-09T12:06:01+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Road traffic, travel time measures and vehicle speed compliance statistics: pre-release access",
+   "link": "https://www.gov.uk/government/publications/pre-release-access-lists-for-road-traffic-speeds-and-congestion-series",
+   "summary": "Post holders given access to road traffic, speeds and congestion statistics up to 24 hours prior to release.",
+   "date": "2026-12-09T09:30:00+00:00",
+   "source": "DfT guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
   {
    "title": "A guide to instructing transport consultants",
    "link": "https://www.gov.uk/guidance/a-guide-to-instructing-transport-consultants",
@@ -320,15 +338,6 @@
    "summary": "Guidance to help local authorities to develop policies on the safe use of cross-pavement electric vehicle charging solutions.",
    "date": "2026-11-04T14:47:43+00:00",
    "source": "DfT guidance",
-   "type": "Guidance update",
-   "section": "updates"
-  },
-  {
-   "title": "Find a dangerous goods safety adviser",
-   "link": "https://www.gov.uk/government/publications/find-a-dangerous-goods-safety-adviser",
-   "summary": "Find contact details for dangerous goods safety advisers (DGSA) that can help you transport dangerous goods safely.",
-   "date": "2026-11-03T12:03:46+00:00",
-   "source": "DVSA guidance",
    "type": "Guidance update",
    "section": "updates"
   },
