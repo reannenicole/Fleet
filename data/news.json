@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:52+00:00",
+ "updated": "2026-12-11T23:36+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -31,7 +31,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 10
+   "count": 11
   },
   {
    "source": "Traffic Commissioners guidance",
@@ -79,7 +79,7 @@
    "section": "news",
    "ok": true,
    "checked": 20,
-   "count": 2
+   "count": 1
   },
   {
    "source": "DVSA Moving On blog",
@@ -107,6 +107,15 @@
   }
  ],
  "items": [
+  {
+   "title": "Provide MOT training courses",
+   "link": "https://www.gov.uk/guidance/become-an-mot-training-provider",
+   "summary": "How to provide MOT tester and manager qualification courses, and MOT tester annual training courses – including the topics the training must cover.",
+   "date": "2026-12-11T10:28:40+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
   {
    "title": "Find a dangerous goods safety adviser",
    "link": "https://www.gov.uk/government/publications/find-a-dangerous-goods-safety-adviser",
