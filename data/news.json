@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:44+00:00",
+ "updated": "2026-12-15T01:54+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -63,7 +63,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 4
+   "count": 5
   },
   {
    "source": "DVSA consultations",
@@ -103,10 +103,37 @@
    "section": "news",
    "ok": true,
    "checked": 20,
-   "count": 1
+   "count": 2
   }
  ],
  "items": [
+  {
+   "title": "National Standards for taxi and private hire vehicle licensing",
+   "link": "https://www.gov.uk/government/consultations/national-standards-for-taxi-and-private-hire-vehicle-licensing",
+   "summary": "Seeks views on licensing standards for taxis and private hire vehicles (PHVs), taxi and PHV drivers and PHV operators in England.",
+   "date": "2026-12-15T00:01:07+00:00",
+   "source": "DfT consultations",
+   "type": "Consultation",
+   "section": "updates"
+  },
+  {
+   "title": "Local transport authorities and the licensing of taxis and private hire vehicles",
+   "link": "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
+   "summary": "Seeks views on making all local transport authorities in England responsible for taxi and private hire vehicle licensing.",
+   "date": "2026-12-15T00:01:07+00:00",
+   "source": "DfT consultations",
+   "type": "Consultation",
+   "section": "updates"
+  },
+  {
+   "title": "Passenger protections boosted in taxi and private hire vehicle licensing shake-up",
+   "link": "https://www.gov.uk/government/news/passenger-protections-boosted-in-taxi-and-private-hire-vehicle-licensing-shake-up",
+   "summary": "Reforming taxi and PHV licensing for good by improving consistency and raising standards across England.",
+   "date": "2026-12-15T00:01:07+00:00",
+   "source": "DfT news",
+   "type": "News",
+   "section": "news"
+  },
   {
    "title": "Provide MOT training courses",
    "link": "https://www.gov.uk/guidance/become-an-mot-training-provider",
