@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-16T02:23+00:00",
+ "updated": "2026-12-16T17:18+00:00",
  "feeds": [
   {
    "source": "New UK laws",
    "type": "New law",
    "section": "updates",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "checked": 40,
+   "count": 0
   },
   {
    "source": "New Acts of Parliament",
@@ -46,7 +47,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 4
+   "count": 1
   },
   {
    "source": "DVLA guidance",
