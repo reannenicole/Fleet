@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-15T01:54+00:00",
+ "updated": "2026-12-16T02:23+00:00",
  "feeds": [
   {
    "source": "New UK laws",
    "type": "New law",
    "section": "updates",
-   "ok": true,
-   "checked": 40,
-   "count": 0
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "New Acts of Parliament",
@@ -31,7 +30,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 11
+   "count": 12
   },
   {
    "source": "Traffic Commissioners guidance",
@@ -39,7 +38,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 3
+   "count": 4
   },
   {
    "source": "DfT guidance",
@@ -103,17 +102,35 @@
    "section": "news",
    "ok": true,
    "checked": 20,
-   "count": 2
+   "count": 3
   }
  ],
  "items": [
   {
-   "title": "National Standards for taxi and private hire vehicle licensing",
-   "link": "https://www.gov.uk/government/consultations/national-standards-for-taxi-and-private-hire-vehicle-licensing",
-   "summary": "Seeks views on licensing standards for taxis and private hire vehicles (PHVs), taxi and PHV drivers and PHV operators in England.",
-   "date": "2026-12-15T00:01:07+00:00",
-   "source": "DfT consultations",
-   "type": "Consultation",
+   "title": "Russian shadow fleet vessel SMYRTOS",
+   "link": "https://www.gov.uk/government/speeches/russian-shadow-fleet-vessel-smyrtos",
+   "summary": "An update on detention of the Russian shadow fleet vessel SMYRTOS.",
+   "date": "2026-12-15T16:07:54+00:00",
+   "source": "DfT news",
+   "type": "News",
+   "section": "news"
+  },
+  {
+   "title": "Find a DVSA earned recognition auditor",
+   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-authorised-audit-providers",
+   "summary": "Find contact details for approved auditors to carry out system and process audits on your vehicle operator business so you can join DVSA earned recognition.",
+   "date": "2026-12-15T13:58:42+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Report a Bridge Strike",
+   "link": "https://www.gov.uk/guidance/report-a-bridge-strike",
+   "summary": "This form is to be used by a holder of an operator's licence to notify a Traffic Commissioner when a vehicle used under the licence has struck a bridge. Please ensure you read the details below prior to completing the…",
+   "date": "2026-12-15T11:29:14+00:00",
+   "source": "Traffic Commissioners guidance",
+   "type": "Guidance update",
    "section": "updates"
   },
   {
@@ -126,10 +143,19 @@
    "section": "updates"
   },
   {
+   "title": "National Standards for taxi and private hire vehicle licensing",
+   "link": "https://www.gov.uk/government/consultations/national-standards-for-taxi-and-private-hire-vehicle-licensing",
+   "summary": "Seeks views on licensing standards for taxis and private hire vehicles (PHVs), taxi and PHV drivers and PHV operators in England.",
+   "date": "2026-12-15T00:01:00+00:00",
+   "source": "DfT consultations",
+   "type": "Consultation",
+   "section": "updates"
+  },
+  {
    "title": "Passenger protections boosted in taxi and private hire vehicle licensing shake-up",
    "link": "https://www.gov.uk/government/news/passenger-protections-boosted-in-taxi-and-private-hire-vehicle-licensing-shake-up",
    "summary": "Reforming taxi and PHV licensing for good by improving consistency and raising standards across England.",
-   "date": "2026-12-15T00:01:07+00:00",
+   "date": "2026-12-15T00:01:00+00:00",
    "source": "DfT news",
    "type": "News",
    "section": "news"
@@ -330,15 +356,6 @@
    "date": "2026-11-16T09:30:00+00:00",
    "source": "DVSA consultations",
    "type": "Consultation",
-   "section": "updates"
-  },
-  {
-   "title": "Find a DVSA earned recognition auditor",
-   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-authorised-audit-providers",
-   "summary": "Find contact details for approved auditors to carry out system and process audits on your vehicle operator business so you can join DVSA earned recognition.",
-   "date": "2026-11-13T15:52:36+00:00",
-   "source": "DVSA guidance",
-   "type": "Guidance update",
    "section": "updates"
   },
   {
