@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:18+00:00",
+ "updated": "2026-12-17T13:13+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -47,7 +47,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 1
+   "count": 0
   },
   {
    "source": "DVLA guidance",
