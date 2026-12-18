@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:13+00:00",
+ "updated": "2026-12-18T12:52+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -47,7 +47,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 0
+   "count": 1
   },
   {
    "source": "DVLA guidance",
@@ -107,6 +107,24 @@
   }
  ],
  "items": [
+  {
+   "title": "Running a vehicle recovery business: driver and vehicle safety rules",
+   "link": "https://www.gov.uk/government/publications/guide-for-recovery-operations",
+   "summary": "Rules that vehicle recovery operators and drivers need to follow to run their business legally and safely.",
+   "date": "2026-12-18T10:30:06+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Marketing automated and self-driving vehicles",
+   "link": "https://www.gov.uk/government/publications/marketing-automated-and-self-driving-vehicles",
+   "summary": "Guidance for businesses on marketing automated and self-driving vehicles and driver assistance technology in Great Britain.",
+   "date": "2026-12-18T09:00:07+00:00",
+   "source": "DfT guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
   {
    "title": "Russian shadow fleet vessel SMYRTOS",
    "link": "https://www.gov.uk/government/speeches/russian-shadow-fleet-vessel-smyrtos",
