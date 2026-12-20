@@ -1,29 +1,26 @@
 {
- "updated": "2026-12-19T12:17+00:00",
+ "updated": "2026-12-20T12:27+00:00",
  "feeds": [
   {
    "source": "New UK laws",
    "type": "New law",
    "section": "updates",
-   "ok": true,
-   "checked": 40,
-   "count": 0
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "New Acts of Parliament",
    "type": "New law",
    "section": "updates",
-   "ok": true,
-   "checked": 20,
-   "count": 1
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "Draft laws before Parliament",
    "type": "Draft law",
    "section": "updates",
-   "ok": true,
-   "checked": 20,
-   "count": 0
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "source": "DVSA guidance",
