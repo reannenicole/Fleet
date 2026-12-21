@@ -1,26 +1,29 @@
 {
- "updated": "2026-12-20T12:27+00:00",
+ "updated": "2026-12-21T15:31+00:00",
  "feeds": [
   {
    "source": "New UK laws",
    "type": "New law",
    "section": "updates",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "checked": 40,
+   "count": 0
   },
   {
    "source": "New Acts of Parliament",
    "type": "New law",
    "section": "updates",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "checked": 20,
+   "count": 1
   },
   {
    "source": "Draft laws before Parliament",
    "type": "Draft law",
    "section": "updates",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "checked": 20,
+   "count": 0
   },
   {
    "source": "DVSA guidance",
@@ -28,7 +31,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 12
+   "count": 10
   },
   {
    "source": "Traffic Commissioners guidance",
@@ -44,7 +47,7 @@
    "section": "updates",
    "ok": true,
    "checked": 20,
-   "count": 1
+   "count": 2
   },
   {
    "source": "DVLA guidance",
@@ -104,6 +107,24 @@
   }
  ],
  "items": [
+  {
+   "title": "HGV conspicuity marking rules",
+   "link": "https://www.gov.uk/government/publications/conspicuity-marking-requirements-on-goods-vehicles",
+   "summary": "How to follow the rules about the conspicuity markings that must be fitted to all HGVs.",
+   "date": "2026-12-21T12:15:48+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "MOT testing guide for test stations",
+   "link": "https://www.gov.uk/guidance/mot-testing-guide",
+   "summary": "How the MOT scheme is administered and the rules for authorised examiners, testers and testing different types of vehicles.",
+   "date": "2026-12-21T09:33:40+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
   {
    "title": "Running a vehicle recovery business: driver and vehicle safety rules",
    "link": "https://www.gov.uk/government/publications/guide-for-recovery-operations",
@@ -209,15 +230,6 @@
    "summary": "Guidance for operators on selecting an effective transport consultant to provide services for operator's licences.",
    "date": "2026-12-03T16:26:32+00:00",
    "source": "Traffic Commissioners guidance",
-   "type": "Guidance update",
-   "section": "updates"
-  },
-  {
-   "title": "MOT testing guide for test stations",
-   "link": "https://www.gov.uk/guidance/mot-testing-guide",
-   "summary": "How the MOT scheme is administered and the rules for authorised examiners, testers and testing different types of vehicles.",
-   "date": "2026-12-03T10:46:07+00:00",
-   "source": "DVSA guidance",
    "type": "Guidance update",
    "section": "updates"
   },
