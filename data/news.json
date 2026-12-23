@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:09+00:00",
+ "updated": "2026-12-23T13:54+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -108,6 +108,24 @@
  ],
  "items": [
   {
+   "title": "Improving the management of heavy goods vehicle (HGV) movements: Short Straits and elsewhere",
+   "link": "https://www.gov.uk/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
+   "summary": "Seeks evidence on improving heavy goods vehicles (HGVs) management on the strategic road network, focusing on Short Straits journeys during disruptions and opportunities to provide benefits in Kent.",
+   "date": "2026-12-23T09:30:00+00:00",
+   "source": "DfT consultations",
+   "type": "Consultation",
+   "section": "updates"
+  },
+  {
+   "title": "Provide MOT training courses",
+   "link": "https://www.gov.uk/guidance/become-an-mot-training-provider",
+   "summary": "How to provide MOT tester and manager qualification courses, and MOT tester annual training courses – including the topics the training must cover.",
+   "date": "2026-12-22T14:57:55+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
    "title": "HGV conspicuity marking rules",
    "link": "https://www.gov.uk/government/publications/conspicuity-marking-requirements-on-goods-vehicles",
    "summary": "How to follow the rules about the conspicuity markings that must be fitted to all HGVs.",
@@ -196,15 +214,6 @@
    "source": "DfT news",
    "type": "News",
    "section": "news"
-  },
-  {
-   "title": "Provide MOT training courses",
-   "link": "https://www.gov.uk/guidance/become-an-mot-training-provider",
-   "summary": "How to provide MOT tester and manager qualification courses, and MOT tester annual training courses – including the topics the training must cover.",
-   "date": "2026-12-11T10:28:40+00:00",
-   "source": "DVSA guidance",
-   "type": "Guidance update",
-   "section": "updates"
   },
   {
    "title": "Find a dangerous goods safety adviser",
