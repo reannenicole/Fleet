@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:05+00:00",
+ "updated": "2026-12-30T14:25+00:00",
  "feeds": [
   {
    "source": "New UK laws",
@@ -108,6 +108,24 @@
  ],
  "items": [
   {
+   "title": "Find a DVSA earned recognition auditor",
+   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-authorised-audit-providers",
+   "summary": "Find contact details for approved auditors to carry out system and process audits on your vehicle operator business so you can join DVSA earned recognition.",
+   "date": "2026-12-30T11:45:11+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
+   "title": "Find software and IT that works with DVSA earned recognition",
+   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-it-or-software-you-need",
+   "summary": "Find driver and vehicle software and IT systems that can report on performance measures for the DVSA earned recognition scheme for vehicle operators.",
+   "date": "2026-12-30T11:25:51+00:00",
+   "source": "DVSA guidance",
+   "type": "Guidance update",
+   "section": "updates"
+  },
+  {
    "title": "International road haulage permits for some non-EU countries",
    "link": "https://www.gov.uk/guidance/international-road-haulage-permits-for-some-non-eu-countries",
    "summary": "Apply for permits to travel to or through Azerbaijan, Belarus, Georgia, Kazakhstan, Morocco, Norway, Russia, Tunisia, Turkey and Ukraine.",
@@ -180,15 +198,6 @@
    "section": "news"
   },
   {
-   "title": "Find a DVSA earned recognition auditor",
-   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-authorised-audit-providers",
-   "summary": "Find contact details for approved auditors to carry out system and process audits on your vehicle operator business so you can join DVSA earned recognition.",
-   "date": "2026-12-15T13:58:42+00:00",
-   "source": "DVSA guidance",
-   "type": "Guidance update",
-   "section": "updates"
-  },
-  {
    "title": "Report a Bridge Strike",
    "link": "https://www.gov.uk/guidance/report-a-bridge-strike",
    "summary": "This form is to be used by a holder of an operator's licence to notify a Traffic Commissioner when a vehicle used under the licence has struck a bridge. Please ensure you read the details below prior to completing the…",
@@ -248,15 +257,6 @@
    "summary": "Guidance for operators on selecting an effective transport consultant to provide services for operator's licences.",
    "date": "2026-12-03T16:26:32+00:00",
    "source": "Traffic Commissioners guidance",
-   "type": "Guidance update",
-   "section": "updates"
-  },
-  {
-   "title": "Find software and IT that works with DVSA earned recognition",
-   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-it-or-software-you-need",
-   "summary": "Find driver and vehicle software and IT systems that can report on performance measures for the DVSA earned recognition scheme for vehicle operators.",
-   "date": "2026-12-02T17:40:26+00:00",
-   "source": "DVSA guidance",
    "type": "Guidance update",
    "section": "updates"
   },
