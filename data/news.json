@@ -1,29 +1,26 @@
 {
- "updated": "2026-12-31T14:37+00:00",
+ "updated": "2027-01-01T15:01+00:00",
  "feeds": [
   {
    "source": "New UK laws",
    "type": "New law",
    "section": "updates",
-   "ok": true,
-   "checked": 40,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Temporarily Unavailable"
   },
   {
    "source": "New Acts of Parliament",
    "type": "New law",
    "section": "updates",
-   "ok": true,
-   "checked": 20,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 503: Service Temporarily Unavailable"
   },
   {
    "source": "Draft laws before Parliament",
    "type": "Draft law",
    "section": "updates",
-   "ok": true,
-   "checked": 20,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 503: Service Temporarily Unavailable"
   },
   {
    "source": "DVSA guidance",
